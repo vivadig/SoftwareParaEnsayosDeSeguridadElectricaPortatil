@@ -108,8 +108,12 @@ El equipo incorpora dos transformadores específicos:
 El banco incorpora fusibles de \SI{1}{\ampere} en la alimentación del medidor y de
 la bobina del contactor, un fusible de \SI{10}{\ampere} en el camino del DUT y la
 tierra de protección conectada directamente al DUT, sin pasar por el contactor.
-El banco no cuenta con interruptor diferencial; el riesgo se mitiga por
-procedimiento (no manipular nada energizado y desconectar antes de intervenir).
+Por diseño, el banco debe contar además con un interruptor diferencial de alta
+sensibilidad (\SI{30}{\milli\ampere}) en su alimentación, aguas arriba de todos los
+circuitos. El equipo construido no lo incluye: los componentes los proveía SYGlab y
+la empresa no lo suministró. Se dejó indicado a SYGlab que debe incorporarse; hasta
+que se instale, el riesgo se mitiga por procedimiento (no manipular nada energizado
+y desconectar antes de intervenir).
 
 \paragraph{Instrumento patrón previsto.}
 Para calibrar y validar metrológicamente el equipo se prevé contrastarlo con

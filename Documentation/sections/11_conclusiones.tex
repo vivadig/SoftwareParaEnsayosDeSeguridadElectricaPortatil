@@ -111,7 +111,8 @@ el banco (Anexo~\ref{anx:cumplimiento_cronograma}).
     \item El banco mide a la tensión de red disponible y no a la tensión nominal
           del aparato, lo que afecta el veredicto de aparatos cercanos al límite.
     \item La interferencia de la placa de relés está mitigada, pero no eliminada.
-    \item El banco no tiene interruptor diferencial.
+    \item El banco construido no tiene el interruptor diferencial previsto en el
+          diseño, porque SYGlab, que proveía los componentes, no lo suministró.
 \end{itemize}
 
 \subsection{Trabajo futuro}
@@ -125,7 +126,7 @@ el banco (Anexo~\ref{anx:cumplimiento_cronograma}).
           patrones del modo de verificación.
     \item Comandar el contactor desde el ESP32 con un relé optoacoplado (el
           firmware ya admite los comandos) y aislar galvánicamente el USB.
-    \item Incorporar un interruptor diferencial y regular o corregir la tensión de
+    \item Incorporar el interruptor diferencial previsto en el diseño y regular o corregir la tensión de
           ensayo de consumo.
     \item Registrar en el historial la tensión y la corriente medidas en rigidez
           dieléctrica, y medir los tiempos frente al método manual para
